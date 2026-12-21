@@ -1,0 +1,15 @@
+# Explicit allowlist for this public case study
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SHA256SUMS.txt
+!/Public/
+/Public/*
+!/Public/README.md
+!/Public/Test-NetworkAcl.ps1
+!/Public/Case-changes.csv
+!/Advanced/
+/Advanced/*
+!/Advanced/ADMIN-ONLY.md
+!/Advanced/Repair-CaseAcl.ps1

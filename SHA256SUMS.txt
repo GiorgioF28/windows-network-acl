@@ -1,0 +1,2 @@
+2bf34020ba002bec2808c3225214a8588e8a4bf8faec832e79c3f84cadf056e8  Community-read-only.zip
+b7a0cb7e9a50f423d4b4ff70472bf14887dae84876b76f9c893d8d9f6a4f2992  Administrator-review.zip

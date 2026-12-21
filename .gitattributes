@@ -1,0 +1,4 @@
+*.ps1 -text
+*.md -text
+*.csv -text
+*.txt -text
